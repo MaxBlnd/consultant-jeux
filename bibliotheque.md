@@ -1,6 +1,6 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 28/11/2026 à 14:25 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 29/11/2026 à 14:44 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
@@ -9,7 +9,7 @@
 - Jamais lancés : 100
 - Lancés moins d'une heure : 59
 - Temps de jeu total : 3951,0 h
-- Jeux dans la liste de souhaits : 445
+- Jeux dans la liste de souhaits : 446
 
 ## Liste de souhaits
 
@@ -94,6 +94,7 @@
 | [Pacific Drive](https://store.steampowered.com/app/1458140) | 17,99€ | -60 % | 44,99€ | textes | 29/06/2024 |
 | [Ratchet & Clank: Rift Apart](https://store.steampowered.com/app/1895880) | 23,99€ | -60 % | 59,99€ | textes + voix | 02/01/2026 |
 | [TRIANGLE STRATEGY](https://store.steampowered.com/app/1850510) | 23,99€ | -60 % | 59,99€ | textes | 07/04/2025 |
+| [Winter Survival](https://store.steampowered.com/app/1394960) | 7,39€ | -60 % | 18,49€ | textes | 20/11/2025 |
 | [Nova Lands](https://store.steampowered.com/app/1501610) | 8,99€ | -55 % | 19,99€ | textes | 21/07/2024 |
 | [SKALD: Against the Black Priory](https://store.steampowered.com/app/1069160) | 6,74€ | -55 % | 14,99€ | non | 22/03/2026 |
 | [Anno 1701 History Edition](https://store.steampowered.com/app/2820140) | 4,99€ | -50 % | 9,99€ | textes + voix | 23/05/2026 |
@@ -126,7 +127,7 @@
 | [Shredders](https://store.steampowered.com/app/1874170) | 17,99€ | -40 % | 29,99€ | textes | 09/12/2025 |
 | [Sonic Racing: CrossWorlds](https://store.steampowered.com/app/2486820) | 23,99€ | -40 % | 39,99€ | textes + voix | 20/08/2025 |
 | [Split Fiction](https://store.steampowered.com/app/2001120) | 29,99€ | -40 % | 49,99€ | textes + voix | 09/11/2025 |
-| [Arctic Awakening](https://store.steampowered.com/app/1275550) | 15,99€ | -36 % | 24,99€ | textes | 29/06/2024 |
+| [Verho - Curse of Faces](https://store.steampowered.com/app/3017330) | 11,99€ | -40 % | 19,99€ | textes | 07/06/2026 |
 | [Esoteric Ebb](https://store.steampowered.com/app/2057760) | 15,99€ | -36 % | 24,99€ | non | 15/05/2026 |
 | [Age of Reforging: The Freelands](https://store.steampowered.com/app/1161830) | 18,84€ | -35 % | 28,99€ | textes | 25/07/2026 |
 | [DRAGON QUEST I & II HD-2D Remake](https://store.steampowered.com/app/2893570) | 38,99€ | -35 % | 59,99€ | textes | 07/04/2025 |
@@ -156,6 +157,7 @@
 | [Voidling Bound: Creature Evolution Shooter](https://store.steampowered.com/app/2004680) | 20,39€ | -20 % | 25,49€ | textes + voix | 26/06/2026 |
 | [Warhammer 40,000: Boltgun 2](https://store.steampowered.com/app/3115160) | 19,99€ | -20 % | 24,99€ | textes | 21/05/2026 |
 | [ZERO PARADES: Director's Cut](https://store.steampowered.com/app/2863680) | 31,99€ | -20 % | 39,99€ | non | 16/03/2026 |
+| [Car Park Capital](https://store.steampowered.com/app/3031880) | 14,84€ | -10 % | 16,49€ | textes | 28/11/2026 |
 | [RimWorld - Odyssey](https://store.steampowered.com/app/3022790) | 21,14€ | -10 % | 23,49€ | textes | 25/05/2026 |
 | [(the) Gnorp Apologue](https://store.steampowered.com/app/1473350) | 5,69€ |  |  | textes | 29/06/2024 |
 | [A Hat in Time](https://store.steampowered.com/app/253230) | 28,99€ |  |  | textes | 21/01/2023 |
@@ -166,6 +168,7 @@
 | [Agent 64: Spies Never Die](https://store.steampowered.com/app/1574480) | 21,64€ |  |  | textes | 19/07/2026 |
 | [Alkahest](https://store.steampowered.com/app/3016620) | Pas encore sorti |  |  | textes | 01/03/2026 |
 | [Among Ashes](https://store.steampowered.com/app/2430900) | 14,79€ |  |  | textes | 22/03/2026 |
+| [Arctic Awakening](https://store.steampowered.com/app/1275550) | 24,99€ |  |  | textes | 29/06/2024 |
 | [ASCII Dungeon Crawl: Doorfall](https://store.steampowered.com/app/4984210) | Pas encore sorti |  |  | non | 16/10/2026 |
 | [ASKA](https://store.steampowered.com/app/1898300) | 24,99€ |  |  | textes | 29/06/2024 |
 | [ATOM RPG Trudograd](https://store.steampowered.com/app/1139940) | 10,99€ |  |  | textes | 22/03/2026 |
@@ -445,7 +448,6 @@
 | [Vampire Hunters](https://store.steampowered.com/app/2206270) | 14,79€ |  |  | textes | 18/08/2025 |
 | [Vampire Survivors](https://store.steampowered.com/app/1794680) | 4,99€ |  |  | textes | 25/08/2025 |
 | [Vampires: Bloodlord Rising](https://store.steampowered.com/app/2191500) | 19,99€ |  |  | textes | 27/01/2026 |
-| [Verho - Curse of Faces](https://store.steampowered.com/app/3017330) | 19,99€ |  |  | textes | 07/06/2026 |
 | [Vivarium](https://store.steampowered.com/app/4735760) | Pas encore sorti |  |  | non | 16/09/2026 |
 | [Voyagers of Nera](https://store.steampowered.com/app/2686630) | 29,99€ |  |  | textes | 01/09/2026 |
 | [Warhammer 40,000: Dawn of War - Definitive Edition](https://store.steampowered.com/app/3556750) | 28,49€ |  |  | textes + voix | 25/05/2026 |
@@ -453,7 +455,6 @@
 | [Wayfinder](https://store.steampowered.com/app/1171690) | 24,50€ |  |  | textes + voix | 22/08/2026 |
 | [WE ARE SO DEAD](https://store.steampowered.com/app/4796830) | 8,15€ |  |  | textes | 15/08/2026 |
 | [Wildermyth](https://store.steampowered.com/app/763890) | 20,99€ |  |  | textes | 25/05/2026 |
-| [Winter Survival](https://store.steampowered.com/app/1394960) | 18,49€ |  |  | textes | 20/11/2025 |
 | [Winter Whiskers](https://store.steampowered.com/app/4484810) | Pas encore sorti |  |  | non | 22/08/2026 |
 | [Witchbrook](https://store.steampowered.com/app/1846700) | Pas encore sorti |  |  | textes | 03/04/2025 |
 | [Witchfire](https://store.steampowered.com/app/3156770) | 39,99€ |  |  | textes | 24/06/2026 |
