@@ -1,6 +1,6 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 10/12/2026 à 21:05 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 11/12/2026 à 22:17 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
@@ -21,6 +21,7 @@
 | [SUPER DRAGON BALL HEROES WORLD MISSION](https://store.steampowered.com/app/798510) | 4,99€ | -90 % | 49,99€ | textes | 26/08/2025 |
 | [CONTROL Ultimate Edition](https://store.steampowered.com/app/870780) | 5,99€ | -85 % | 39,99€ | textes + voix | 05/10/2025 |
 | [Dread Templar](https://store.steampowered.com/app/1334730) | 2,99€ | -85 % | 19,99€ | textes | 16/08/2025 |
+| [Eliosi's Hunt](https://store.steampowered.com/app/494700) | 1,46€ | -85 % | 9,75€ | non | 19/08/2025 |
 | [GRAVEN](https://store.steampowered.com/app/1371690) | 3,74€ | -85 % | 24,99€ | textes | 22/03/2026 |
 | [TEKKEN 7](https://store.steampowered.com/app/389730) | 5,99€ | -85 % | 39,99€ | textes | 02/01/2026 |
 | [Ni no Kuni™ II: Revenant Kingdom](https://store.steampowered.com/app/589360) | 9,59€ | -84 % | 59,99€ | textes | 19/09/2026 |
@@ -30,7 +31,6 @@
 | [Monster Sanctuary](https://store.steampowered.com/app/814370) | 3,99€ | -80 % | 19,99€ | textes | 22/10/2025 |
 | [Slime Rancher](https://store.steampowered.com/app/433340) | 3,79€ | -80 % | 18,99€ | textes | 07/04/2025 |
 | [Tomb Raider IV-VI Remastered](https://store.steampowered.com/app/2525380) | 5,79€ | -80 % | 28,99€ | textes + voix | 02/01/2026 |
-| [Transport INC](https://store.steampowered.com/app/936500) | 1,99€ | -80 % | 9,99€ | textes | 27/07/2025 |
 | [Cassette Beasts](https://store.steampowered.com/app/1321440) | 4,99€ | -75 % | 19,99€ | textes | 22/10/2025 |
 | [DRAGON BALL XENOVERSE 2](https://store.steampowered.com/app/454650) | 4,99€ | -75 % | 19,99€ | textes | 25/06/2026 |
 | [Forgive Me Father 2](https://store.steampowered.com/app/2272250) | 6,24€ | -75 % | 24,99€ | textes | 19/08/2025 |
@@ -45,14 +45,17 @@
 | [Bendy and the Dark Revival](https://store.steampowered.com/app/1063660) | 5,69€ | -70 % | 18,99€ | textes | 25/06/2026 |
 | [Bendy and the Ink Machine](https://store.steampowered.com/app/622650) | 5,54€ | -70 % | 18,49€ | textes | 28/12/2025 |
 | [Planet Coaster 2](https://store.steampowered.com/app/2688950) | 14,99€ | -70 % | 49,99€ | textes + voix | 31/08/2026 |
+| [Vampire Hunters](https://store.steampowered.com/app/2206270) | 4,43€ | -70 % | 14,79€ | textes | 18/08/2025 |
 | [DUSK](https://store.steampowered.com/app/519860) | 6,43€ | -67 % | 19,49€ | textes | 16/08/2025 |
 | [Ghost Trick: Détective fantôme](https://store.steampowered.com/app/1967430) | 9,89€ | -67 % | 29,99€ | textes | 22/03/2026 |
 | [Little Nightmares II](https://store.steampowered.com/app/860510) | 9,89€ | -67 % | 29,99€ | textes | 21/08/2025 |
+| [Pacific Drive](https://store.steampowered.com/app/1458140) | 9,89€ | -67 % | 29,99€ | textes | 29/06/2024 |
 | [Heading Out](https://store.steampowered.com/app/1640630) | 6,99€ | -65 % | 19,99€ | textes | 16/08/2025 |
 | [Bye Sweet Carole](https://store.steampowered.com/app/2428980) | 9,99€ | -60 % | 24,99€ | textes | 19/10/2025 |
 | [Forever Skies](https://store.steampowered.com/app/1641960) | 11,59€ | -60 % | 28,99€ | textes | 09/06/2025 |
 | [Legends of the Round Table](https://store.steampowered.com/app/2387040) | 11,59€ | -60 % | 28,99€ | textes + voix | 12/11/2025 |
 | [Lorelei and the Laser Eyes](https://store.steampowered.com/app/2008920) | 9,19€ | -60 % | 22,99€ | textes | 29/03/2026 |
+| [Ravenfield](https://store.steampowered.com/app/636480) | 6,99€ | -60 % | 17,49€ | non | 16/05/2026 |
 | [The Great Ace Attorney Chronicles](https://store.steampowered.com/app/1158850) | 15,99€ | -60 % | 39,99€ | non | 30/07/2025 |
 | [Winter Survival](https://store.steampowered.com/app/1394960) | 7,39€ | -60 % | 18,49€ | textes | 20/11/2025 |
 | [The Last Spell](https://store.steampowered.com/app/1105670) | 19,79€ | -56 % | 44,99€ | textes | 22/03/2026 |
@@ -60,9 +63,9 @@
 | [Gas Station Simulator](https://store.steampowered.com/app/1149620) | 8,77€ | -55 % | 19,50€ | textes | 21/09/2026 |
 | [Among Ashes](https://store.steampowered.com/app/2430900) | 7,39€ | -50 % | 14,79€ | textes | 22/03/2026 |
 | [Barotrauma](https://store.steampowered.com/app/602960) | 17,49€ | -50 % | 34,99€ | textes | 16/07/2024 |
-| [Chants of Sennaar](https://store.steampowered.com/app/1931770) | 9,99€ | -50 % | 19,99€ | textes | 30/07/2026 |
 | [Dead Cells](https://store.steampowered.com/app/588650) | 12,49€ | -50 % | 24,99€ | textes + voix | 06/04/2025 |
 | [DEATH NOTE Killer Within](https://store.steampowered.com/app/2213190) | 4,99€ | -50 % | 9,99€ | textes | 28/06/2026 |
+| [Escape Simulator](https://store.steampowered.com/app/1435790) | 8,49€ | -50 % | 16,99€ | textes + voix | 01/08/2026 |
 | [Ghostrunner](https://store.steampowered.com/app/1139900) | 19,99€ | -50 % | 39,99€ | textes | 15/04/2025 |
 | [Golden Light](https://store.steampowered.com/app/1245430) | 9,99€ | -50 % | 19,99€ | textes | 29/06/2026 |
 | [Little Nightmares III](https://store.steampowered.com/app/1392860) | 19,99€ | -50 % | 39,99€ | textes | 12/06/2024 |
@@ -87,7 +90,6 @@
 | [Verho - Curse of Faces](https://store.steampowered.com/app/3017330) | 11,99€ | -40 % | 19,99€ | textes | 07/06/2026 |
 | [Voyagers of Nera](https://store.steampowered.com/app/2686630) | 17,99€ | -40 % | 29,99€ | textes | 01/09/2026 |
 | [WE ARE SO DEAD](https://store.steampowered.com/app/4796830) | 5,05€ | -38 % | 8,15€ | textes | 15/08/2026 |
-| [Age of Reforging: The Freelands](https://store.steampowered.com/app/1161830) | 18,84€ | -35 % | 28,99€ | textes | 25/07/2026 |
 | [Duskfade](https://store.steampowered.com/app/2542020) | 19,49€ | -35 % | 29,99€ | textes | 16/01/2026 |
 | [HELLMART](https://store.steampowered.com/app/3762550) | 9,61€ | -35 % | 14,79€ | textes | 14/08/2026 |
 | [Horripilant](https://store.steampowered.com/app/3525970) | 5,06€ | -35 % | 7,79€ | textes | 18/05/2026 |
@@ -102,11 +104,12 @@
 | [GYLT](https://store.steampowered.com/app/2206210) | 13,39€ | -33 % | 19,99€ | textes + voix | 22/12/2025 |
 | [CARIMARA: Beneath the forlorn limbs](https://store.steampowered.com/app/3570370) | 3,49€ | -30 % | 4,99€ | textes + voix | 28/06/2026 |
 | [Eclipsium](https://store.steampowered.com/app/2419670) | 8,95€ | -30 % | 12,79€ | textes | 04/01/2026 |
-| [Infection Free Zone](https://store.steampowered.com/app/1465460) | 17,49€ | -30 % | 24,99€ | textes | 25/05/2025 |
+| [Escape Simulator 2](https://store.steampowered.com/app/2879840) | 11,89€ | -30 % | 16,99€ | textes | 31/05/2026 |
 | [REANIMAL](https://store.steampowered.com/app/2129530) | 27,99€ | -30 % | 39,99€ | textes + voix | 26/10/2025 |
 | [Satisfactory](https://store.steampowered.com/app/526870) | 27,29€ | -30 % | 38,99€ | textes | 16/05/2025 |
 | [STAR WARS: Galactic Racer™](https://store.steampowered.com/app/4078430) | 55,99€ | -30 % | 79,99€ | textes | 19/08/2026 |
 | [Travellers Rest](https://store.steampowered.com/app/1139980) | 12,59€ | -30 % | 17,99€ | textes | 25/06/2026 |
+| [Witchfire](https://store.steampowered.com/app/3156770) | 27,99€ | -30 % | 39,99€ | textes | 24/06/2026 |
 | [Dragon's Dogma 2](https://store.steampowered.com/app/2054970) | 29,99€ | -25 % | 39,99€ | textes | 11/01/2026 |
 | [GRAIN ROT](https://store.steampowered.com/app/4450620) | 7,49€ | -25 % | 9,99€ | textes | 19/07/2026 |
 | [Hollow Knight: Silksong](https://store.steampowered.com/app/1030300) | 14,62€ | -25 % | 19,50€ | textes + voix | 09/09/2025 |
@@ -123,16 +126,15 @@
 | [Shroom and Gloom](https://store.steampowered.com/app/3271280) | 11,99€ | -20 % | 14,99€ | non | 07/06/2026 |
 | [Starminer](https://store.steampowered.com/app/1116050) | 23,99€ | -20 % | 29,99€ | non | 28/05/2026 |
 | [Starvester](https://store.steampowered.com/app/4194800) | 5,75€ | -20 % | 7,19€ | textes | 29/05/2026 |
-| [SULFUR](https://store.steampowered.com/app/2124120) | 23,99€ | -20 % | 29,99€ | textes | 07/06/2026 |
 | [The Blood of Dawnwalker](https://store.steampowered.com/app/3751260) | 63,99€ | -20 % | 79,99€ | textes + voix | 13/09/2026 |
 | [Winter Whiskers](https://store.steampowered.com/app/4484810) | 4,79€ | -20 % | 5,99€ | non | 22/08/2026 |
-| [ZERO PARADES: Director's Cut](https://store.steampowered.com/app/2863680) | 31,99€ | -20 % | 39,99€ | non | 16/03/2026 |
 | [Wish Upon A Llama](https://store.steampowered.com/app/2262630) | 17,54€ | -10 % | 19,49€ | textes | 08/12/2026 |
 | [(the) Gnorp Apologue](https://store.steampowered.com/app/1473350) | 5,69€ |  |  | textes | 29/06/2024 |
 | [A Hat in Time](https://store.steampowered.com/app/253230) | 28,99€ |  |  | textes | 21/01/2023 |
 | [A Story About My Uncle](https://store.steampowered.com/app/278360) | 14,99€ |  |  | textes | 17/04/2025 |
 | [A Way Out](https://store.steampowered.com/app/1222700) | 29,99€ |  |  | textes | 26/11/2025 |
 | [Abiotic Factor](https://store.steampowered.com/app/427410) | 33,99€ |  |  | textes | 29/06/2024 |
+| [Age of Reforging: The Freelands](https://store.steampowered.com/app/1161830) | 28,99€ |  |  | textes | 25/07/2026 |
 | [Age of Wonders 4](https://store.steampowered.com/app/1669000) | 49,99€ |  |  | textes | 21/05/2026 |
 | [Agent 64: Spies Never Die](https://store.steampowered.com/app/1574480) | 21,64€ |  |  | textes | 19/07/2026 |
 | [Alaloth: Champions of The Four Kingdoms](https://store.steampowered.com/app/919360) | 34,99€ |  |  | textes | 22/03/2026 |
@@ -165,6 +167,7 @@
 | [Cat Parents](https://store.steampowered.com/app/4328440) | Pas encore sorti |  |  | textes | 22/03/2026 |
 | [Cataclismo](https://store.steampowered.com/app/1422440) | 29,99€ |  |  | textes | 18/07/2024 |
 | [Catherine Classic](https://store.steampowered.com/app/893180) | 19,99€ |  |  | textes | 29/08/2025 |
+| [Chants of Sennaar](https://store.steampowered.com/app/1931770) | 19,99€ |  |  | textes | 30/07/2026 |
 | [Chernobylite Complete Edition](https://store.steampowered.com/app/1016800) | 29,99€ |  |  | textes | 24/06/2026 |
 | [Chill Pulse](https://store.steampowered.com/app/2826180) | 4,99€ |  |  | textes | 22/04/2025 |
 | [Chronicon](https://store.steampowered.com/app/375480) | 13,79€ |  |  | textes | 02/01/2026 |
@@ -209,12 +212,9 @@
 | [Eco](https://store.steampowered.com/app/382310) | 28,99€ |  |  | textes | 18/08/2026 |
 | [Eiyuden Chronicle: Hundred Heroes](https://store.steampowered.com/app/1658280) | 49,99€ |  |  | textes | 31/08/2025 |
 | [ELDEN RING NIGHTREIGN](https://store.steampowered.com/app/2622380) | 39,99€ |  |  | textes | 31/12/2024 |
-| [Eliosi's Hunt](https://store.steampowered.com/app/494700) | 9,75€ |  |  | non | 19/08/2025 |
 | [Endacopia](https://store.steampowered.com/app/2684630) | 16,76€ |  |  | non | 28/07/2026 |
 | [ENDLESS Space™ 2](https://store.steampowered.com/app/392110) | 37,99€ |  |  | textes | 21/05/2026 |
 | [Epicenter VR](https://store.steampowered.com/app/1887760) | Gratuit |  |  | non | 21/08/2023 |
-| [Escape Simulator](https://store.steampowered.com/app/1435790) | 16,99€ |  |  | textes + voix | 01/08/2026 |
-| [Escape Simulator 2](https://store.steampowered.com/app/2879840) | 16,99€ |  |  | textes | 31/05/2026 |
 | [Esoteric Ebb](https://store.steampowered.com/app/2057760) | 24,99€ |  |  | non | 15/05/2026 |
 | [Eternal Strands](https://store.steampowered.com/app/1491410) | 29,99€ |  |  | textes + voix | 05/01/2026 |
 | [Euro Truck Simulator 2](https://store.steampowered.com/app/227300) | 19,99€ |  |  | textes | 22/06/2025 |
@@ -254,6 +254,7 @@
 | [Hitman: Absolution™](https://store.steampowered.com/app/203140) | 19,99€ |  |  | textes + voix | 02/02/2025 |
 | [Immortal Redneck](https://store.steampowered.com/app/595140) | 19,95€ |  |  | textes | 28/06/2026 |
 | [Imprinted](https://store.steampowered.com/app/3980340) | Pas encore sorti |  |  | non | 03/03/2026 |
+| [Infection Free Zone](https://store.steampowered.com/app/1465460) | 24,99€ |  |  | textes | 25/05/2025 |
 | [Into the Radius 2](https://store.steampowered.com/app/2307350) | 38,99€ |  |  | non | 26/10/2025 |
 | [Intravenous](https://store.steampowered.com/app/1486630) | 19,99€ |  |  | non | 16/07/2024 |
 | [inZOI](https://store.steampowered.com/app/2456740) | 39,99€ |  |  | textes | 02/09/2024 |
@@ -328,7 +329,6 @@
 | [OUTRIDERS](https://store.steampowered.com/app/680420) | 19,99€ |  |  | textes + voix | 05/08/2026 |
 | [Outward 2](https://store.steampowered.com/app/2849490) | Pas encore sorti |  |  | textes + voix | 02/01/2026 |
 | [Over The Top: WWI](https://store.steampowered.com/app/2778610) | 19,14€ |  |  | textes | 22/08/2026 |
-| [Pacific Drive](https://store.steampowered.com/app/1458140) | 29,99€ |  |  | textes | 29/06/2024 |
 | [Paper Sky](https://store.steampowered.com/app/1617230) | Pas encore sorti |  |  | textes | 06/07/2025 |
 | [PAPERHEAD](https://store.steampowered.com/app/2680280) | 19,99€ |  |  | textes | 01/03/2026 |
 | [Parkitect](https://store.steampowered.com/app/453090) | 24,99€ |  |  | textes | 16/07/2024 |
@@ -354,7 +354,6 @@
 | [Radiolight](https://store.steampowered.com/app/1342690) | 14,79€ |  |  | textes | 24/08/2026 |
 | [Raft](https://store.steampowered.com/app/648800) | 20,49€ |  |  | textes | 15/08/2026 |
 | [Ratchet & Clank: Rift Apart](https://store.steampowered.com/app/1895880) | 59,99€ |  |  | textes + voix | 02/01/2026 |
-| [Ravenfield](https://store.steampowered.com/app/636480) | 17,49€ |  |  | non | 16/05/2026 |
 | [Red Kiss](https://store.steampowered.com/app/2523380) | Pas encore sorti |  |  | non | 07/06/2026 |
 | [Retro Gadgets](https://store.steampowered.com/app/1730260) | 19,99€ |  |  | textes | 29/08/2026 |
 | [Return of the Obra Dinn](https://store.steampowered.com/app/653530) | 19,50€ |  |  | textes | 01/06/2025 |
@@ -400,8 +399,9 @@
 | [Stellaris](https://store.steampowered.com/app/281990) | 49,99€ |  |  | textes | 18/05/2026 |
 | [Stoneshard](https://store.steampowered.com/app/625960) | 24,99€ |  |  | textes | 15/06/2025 |
 | [Stray](https://store.steampowered.com/app/1332010) | 28,49€ |  |  | textes | 13/11/2025 |
-| [Stronghold 4](https://store.steampowered.com/app/2153760) | Pas encore sorti |  |  | textes | 07/06/2026 |
+| [Stronghold 4](https://store.steampowered.com/app/2153760) | Pas encore sorti |  |  | textes + voix | 07/06/2026 |
 | [Subliminal](https://store.steampowered.com/app/2300840) | 9,75€ |  |  | textes | 19/11/2025 |
+| [SULFUR](https://store.steampowered.com/app/2124120) | 29,99€ |  |  | textes | 07/06/2026 |
 | [Summa Expeditionis](https://store.steampowered.com/app/2056200) | 19,99€ |  |  | textes | 07/05/2026 |
 | [Sunkissed City](https://store.steampowered.com/app/2175840) | Pas encore sorti |  |  | non | 20/03/2026 |
 | [Super Kiwi 64](https://store.steampowered.com/app/1949960) | 2,99€ |  |  | non | 22/06/2026 |
@@ -436,6 +436,7 @@
 | [Total War: ROME REMASTERED](https://store.steampowered.com/app/885970) | 29,99€ |  |  | textes + voix | 23/05/2026 |
 | [Tower Unite](https://store.steampowered.com/app/394690) | 19,50€ |  |  | non | 22/04/2025 |
 | [Trails in the Sky 1st Chapter](https://store.steampowered.com/app/3375780) | 59,99€ |  |  | textes | 31/08/2025 |
+| [Transport INC](https://store.steampowered.com/app/936500) | 9,99€ |  |  | textes | 27/07/2025 |
 | [TRIANGLE STRATEGY](https://store.steampowered.com/app/1850510) | 59,99€ |  |  | textes | 07/04/2025 |
 | [Truck-kun is Supporting Me from Another World?!](https://store.steampowered.com/app/3642010) | 18,99€ |  |  | non | 18/08/2026 |
 | [TUNIC](https://store.steampowered.com/app/553420) | 28,99€ |  |  | textes + voix | 30/07/2026 |
@@ -449,7 +450,6 @@
 | [Urban Myth Dissolution Center](https://store.steampowered.com/app/2089600) | 17,49€ |  |  | textes | 13/05/2025 |
 | [Use Your Words](https://store.steampowered.com/app/521350) | 12,99€ |  |  | textes + voix | 11/01/2026 |
 | [Use Your Words 2](https://store.steampowered.com/app/3188960) | 14,49€ |  |  | textes + voix | 11/01/2026 |
-| [Vampire Hunters](https://store.steampowered.com/app/2206270) | 14,79€ |  |  | textes | 18/08/2025 |
 | [Vampire Survivors](https://store.steampowered.com/app/1794680) | 4,99€ |  |  | textes | 25/08/2025 |
 | [Vivarium](https://store.steampowered.com/app/4735760) | Pas encore sorti |  |  | non | 16/09/2026 |
 | [Voidling Bound: Creature Evolution Shooter](https://store.steampowered.com/app/2004680) | 25,49€ |  |  | textes + voix | 26/06/2026 |
@@ -457,9 +457,9 @@
 | [Wayfinder](https://store.steampowered.com/app/1171690) | 24,50€ |  |  | textes + voix | 22/08/2026 |
 | [Wildermyth](https://store.steampowered.com/app/763890) | 20,99€ |  |  | textes | 25/05/2026 |
 | [Witchbrook](https://store.steampowered.com/app/1846700) | Pas encore sorti |  |  | textes | 03/04/2025 |
-| [Witchfire](https://store.steampowered.com/app/3156770) | 39,99€ |  |  | textes | 24/06/2026 |
 | [WorldBox - God Simulator](https://store.steampowered.com/app/1206560) | 19,50€ |  |  | textes | 02/07/2024 |
 | [Yooka-Replaylee](https://store.steampowered.com/app/2448020) | 28,99€ |  |  | textes | 21/12/2025 |
+| [ZERO PARADES: Director's Cut](https://store.steampowered.com/app/2863680) | 39,99€ |  |  | non | 16/03/2026 |
 | [Ziggurat 2](https://store.steampowered.com/app/1159560) | 21,99€ |  |  | textes | 28/06/2026 |
 | [Zort](https://store.steampowered.com/app/3121110) | 4,--€ |  |  | textes | 12/01/2025 |
 
