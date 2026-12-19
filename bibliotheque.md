@@ -1,12 +1,12 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 18/12/2026 à 11:51 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 19/12/2026 à 11:22 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
 
-- Jeux possédés : 308
-- Jamais lancés : 100
+- Jeux possédés : 309
+- Jamais lancés : 101
 - Lancés moins d'une heure : 59
 - Temps de jeu total : 3951,1 h
 - Jeux dans la liste de souhaits : 447
@@ -780,6 +780,7 @@
 - The Life and Suffering of Sir Brante
 - Times and Galaxy
 - Underground Blossom
+- Vampire Party
 - Venba
 - Wednesdays
 - Wild Terra 2: New Lands
