@@ -1,6 +1,6 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 23/12/2026 à 12:51 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 24/12/2026 à 12:53 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
@@ -389,14 +389,12 @@
 | [Turing Complete](https://store.steampowered.com/app/1444480) | 16,39€ | -20 % | 20,49€ | textes | 01/06/2025 |
 | [Voidling Bound: Creature Evolution Shooter](https://store.steampowered.com/app/2004680) | 20,39€ | -20 % | 25,49€ | textes + voix | 26/06/2026 |
 | [Warhammer 40,000: Boltgun 2](https://store.steampowered.com/app/3115160) | 19,99€ | -20 % | 24,99€ | textes | 21/05/2026 |
-| [Winter Whiskers](https://store.steampowered.com/app/4484810) | 4,79€ | -20 % | 5,99€ | non | 22/08/2026 |
 | [ZERO PARADES: Director's Cut](https://store.steampowered.com/app/2863680) | 31,99€ | -20 % | 39,99€ | non | 16/03/2026 |
 | [Craving Wisps](https://store.steampowered.com/app/4334910) | 6,79€ | -15 % | 7,99€ | textes | 28/05/2026 |
 | [Car Park Capital](https://store.steampowered.com/app/3031880) | 14,84€ | -10 % | 16,49€ | textes | 28/11/2026 |
 | [FINAL FANTASY RESONANCE](https://store.steampowered.com/app/3259780) | 44,99€ | -10 % | 49,99€ | textes | 17/08/2026 |
 | [RimWorld - Odyssey](https://store.steampowered.com/app/3022790) | 21,14€ | -10 % | 23,49€ | textes | 25/05/2026 |
 | [Shift At Midnight](https://store.steampowered.com/app/3722330) | 8,99€ | -10 % | 9,99€ | textes + voix | 19/07/2026 |
-| [Wish Upon A Llama](https://store.steampowered.com/app/2262630) | 17,54€ | -10 % | 19,49€ | textes | 08/12/2026 |
 | [Alkahest](https://store.steampowered.com/app/3016620) | Pas encore sorti |  |  | textes | 01/03/2026 |
 | [ASCII Dungeon Crawl: Doorfall](https://store.steampowered.com/app/4984210) | Pas encore sorti |  |  | non | 16/10/2026 |
 | [BACKROOMS](https://store.steampowered.com/app/3673500) | Pas encore sorti |  |  | textes + voix | 28/06/2026 |
@@ -459,6 +457,8 @@
 | [Tomo: Endless Blue](https://store.steampowered.com/app/3301510) | Pas encore sorti |  |  | textes | 16/09/2026 |
 | [Under a Rock](https://store.steampowered.com/app/1667040) | Pas encore sorti |  |  | textes | 30/03/2026 |
 | [Vivarium](https://store.steampowered.com/app/4735760) | Pas encore sorti |  |  | non | 16/09/2026 |
+| [Winter Whiskers](https://store.steampowered.com/app/4484810) | 5,99€ |  |  | non | 22/08/2026 |
+| [Wish Upon A Llama](https://store.steampowered.com/app/2262630) | 19,49€ |  |  | textes | 08/12/2026 |
 | [Witchbrook](https://store.steampowered.com/app/1846700) | Pas encore sorti |  |  | textes | 03/04/2025 |
 | [WorldBox - God Simulator](https://store.steampowered.com/app/1206560) | 19,50€ |  |  | textes | 02/07/2024 |
 | [Zort](https://store.steampowered.com/app/3121110) | 4,--€ |  |  | textes | 12/01/2025 |
