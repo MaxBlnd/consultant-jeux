@@ -1,6 +1,6 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 24/12/2026 à 12:53 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 25/12/2026 à 12:51 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
@@ -465,9 +465,7 @@
 
 ## Joués ces deux dernières semaines
 
-| Jeu | Deux dernières semaines | Total |
-|---|---|---|
-| DRAGON QUEST III HD-2D Remake | 3 min | 30,0 h |
+Aucun jeu lancé ces deux dernières semaines.
 
 ## Jeux lancés (du plus joué au moins joué)
 
