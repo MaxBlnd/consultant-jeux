@@ -1,6 +1,6 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 26/12/2026 à 12:17 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 27/12/2026 à 12:27 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
@@ -396,7 +396,7 @@
 | [RimWorld - Odyssey](https://store.steampowered.com/app/3022790) | 21,14€ | -10 % | 23,49€ | textes | 25/05/2026 |
 | [Shift At Midnight](https://store.steampowered.com/app/3722330) | 8,99€ | -10 % | 9,99€ | textes + voix | 19/07/2026 |
 | [Alkahest](https://store.steampowered.com/app/3016620) | Pas encore sorti |  |  | textes | 01/03/2026 |
-| [ASCII Dungeon Crawl: Doorfall](https://store.steampowered.com/app/4984210) | Pas encore sorti |  |  | non | 16/10/2026 |
+| [ASCII Dungeon Crawl: Doorfall](https://store.steampowered.com/app/4984210) | 5,19€ |  |  | non | 16/10/2026 |
 | [BACKROOMS](https://store.steampowered.com/app/3673500) | Pas encore sorti |  |  | textes + voix | 28/06/2026 |
 | [Become](https://store.steampowered.com/app/3710850) | Pas encore sorti |  |  | textes | 27/02/2026 |
 | [Before the Sun Sets](https://store.steampowered.com/app/4214710) | Pas encore sorti |  |  | non | 29/10/2026 |
