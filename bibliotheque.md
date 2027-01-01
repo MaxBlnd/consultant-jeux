@@ -1,6 +1,6 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 31/12/2026 à 13:41 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 01/01/2027 à 14:09 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
