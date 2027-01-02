@@ -1,15 +1,15 @@
 # Bibliothèque Steam
 
-> Générée automatiquement le 01/01/2027 à 14:09 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
+> Générée automatiquement le 02/01/2027 à 12:49 (heure de Paris). Ne pas modifier à la main : le fichier est réécrit à chaque synchronisation.
 > Les prix de la liste de souhaits datent de cette génération : les revérifier avant de les citer.
 
 ## Résumé
 
-- Jeux possédés : 309
-- Jamais lancés : 101
+- Jeux possédés : 315
+- Jamais lancés : 106
 - Lancés moins d'une heure : 59
-- Temps de jeu total : 3951,1 h
-- Jeux dans la liste de souhaits : 447
+- Temps de jeu total : 3952,1 h
+- Jeux dans la liste de souhaits : 446
 
 ## Liste de souhaits
 
@@ -114,7 +114,6 @@
 | [FINAL FANTASY XII THE ZODIAC AGE](https://store.steampowered.com/app/595520) | 14,99€ | -70 % | 49,99€ | textes | 05/08/2026 |
 | [FINAL FANTASY XV WINDOWS EDITION](https://store.steampowered.com/app/637650) | 10,49€ | -70 % | 34,99€ | textes + voix | 07/04/2025 |
 | [Forager](https://store.steampowered.com/app/751780) | 5,99€ | -70 % | 19,99€ | textes | 31/12/2025 |
-| [Grand Theft Auto IV: The Complete Edition](https://store.steampowered.com/app/12210) | 5,99€ | -70 % | 19,99€ | textes | 17/08/2025 |
 | [Have a Nice Death](https://store.steampowered.com/app/1740720) | 7,49€ | -70 % | 24,99€ | textes | 28/06/2024 |
 | [Kena: Bridge of Spirits](https://store.steampowered.com/app/1954200) | 11,99€ | -70 % | 39,99€ | textes | 02/01/2026 |
 | [Lake](https://store.steampowered.com/app/1118240) | 5,99€ | -70 % | 19,99€ | textes | 25/01/2026 |
@@ -465,7 +464,9 @@
 
 ## Joués ces deux dernières semaines
 
-Aucun jeu lancé ces deux dernières semaines.
+| Jeu | Deux dernières semaines | Total |
+|---|---|---|
+| Age of Empires II: Definitive Edition | 1,0 h | 1,0 h |
 
 ## Jeux lancés (du plus joué au moins joué)
 
@@ -620,6 +621,7 @@ Aucun jeu lancé ces deux dernières semaines.
 | The Sexy Brutale | 1,1 h | — | 29/03/2026 |
 | The Exit 8 | 1,0 h | — | 14/07/2025 |
 | Just Cause 2 | 1,0 h | — | 15/09/2016 |
+| Age of Empires II: Definitive Edition | 1,0 h | — | 02/01/2027 |
 | Terraria | 55 min | — | 22/11/2024 |
 | Black Desert | 54 min | — | 03/03/2024 |
 | Democracy 4 | 51 min | — | 08/07/2023 |
@@ -685,6 +687,7 @@ Aucun jeu lancé ces deux dernières semaines.
 - 100% Orange Juice
 - 911 Operator
 - A Space for the Unbound
+- Against the Storm
 - Apollo Justice: Ace Attorney Trilogy
 - Assassin's Creed III Remastered
 - Assassin's Creed Odyssey
@@ -719,6 +722,10 @@ Aucun jeu lancé ces deux dernières semaines.
 - Exit the Gungeon
 - Fallout 76 Public Test Server
 - Fantasy Idle Dungeon
+- Grand Theft Auto III - The Definitive Edition
+- Grand Theft Auto IV: The Complete Edition
+- Grand Theft Auto: San Andreas - The Definitive Edition
+- Grand Theft Auto: Vice City - The Definitive Edition
 - Great God Grove
 - Half-Life Deathmatch: Source
 - Half-Life: Alyx
